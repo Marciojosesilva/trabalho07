@@ -1,0 +1,417 @@
+/* Padrão de pc*/
+*{
+    color: rgb(255, 255, 255);
+}
+@media  (max-width:4096px){
+    .o{
+        color: #000000;
+    }
+    .s1{
+        height: 945px;
+        border-left: 2px solid rgb(255, 255, 255);
+        
+    }.img1{
+        margin-top: 20px;
+    }
+    .img1{
+        width: 50px;
+        height: 50px;
+    }
+    .img2{
+        width: 125px;
+        height: 130px;
+        margin-top: 60px;
+    }
+    .img3{
+        width: 110px;
+        height: 65px;
+    }
+    .img4{
+        width: 120px;
+        height: 120px;
+        margin-top: 45px;
+    
+    }
+    .img5{
+        width: 65px;
+        height: 60;
+        margin-top: 20px;
+    }
+    .img6{
+        width: 50px;
+        height: 50px;
+        margin-top: 45px;
+    
+    }
+    .img7{
+        width: 60px;
+        height: 55px;
+        margin-top: 45px;
+    
+    }
+    .img8{
+        width: 50px;
+        height: 50px;
+        margin-top: 45px;
+    
+    }
+    .s2{
+        padding-top: 50px;
+    }
+    .s2 h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.42);
+    margin: 10px;
+    border-radius: 5px;
+    margin-top: 25px;
+   }
+   .s2 input{
+    margin-top: 5px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    margin-top: 30px;
+    
+   }
+   .s2 select{
+    color: black;
+    background-color: white;
+    margin-top: 30px;
+   }
+   .s2 option{
+    color: black;
+    border: 5px solid black;
+   }
+   .s2 input[type="submit"]{
+    font-size: 30px;
+    color: white;
+    background-color: black;
+    border-radius: 5px;
+    cursor: pointer;
+   }
+   .bo1{
+    border-radius: 10px;
+    height: 30px;
+    width: 80%;
+    font-size: 18px;
+   }
+   .bo2{
+    border-radius: 10px;
+    height: 25px;
+    font-size: 18px;
+   }
+
+    .s3{
+        border-right: 2px solid rgb(255, 255, 255);
+        padding-inline: 40px;
+    }
+    .sair{
+        margin-left: 1040px;
+        margin-top: -20px;
+    }
+    .nome h1{
+        margin-top: 35px;
+        margin-left: -130px;
+        color: rgb(255, 255, 255);
+        font-size: 15px;
+        font-weight: 600;
+        border-bottom: 2px solid rgb(255, 255, 255);
+        width: 32%;
+    }
+    .sect{
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    .aluguel div{
+        border: 1px solid rgb(255, 255, 255);
+        padding-top: 10px;
+        height: 40px;
+    }
+    .modificaaluguel div{
+        border: 1px solid white;
+        padding-top: 10px;
+        height: 40px;
+        color: #000000;
+        margin-left: -2px;
+    }
+    .cabecalho{
+        margin-top: 30px;
+    }
+
+    .op1{
+        color:#000000;
+    }
+    .editar{
+        background-color: #000000ec;
+        position: fixed;
+        z-index: 2;
+        top: 175px;
+        color: #000000;
+        left: 52%;
+        width: 380px;
+        height: 460px;
+        display: none;
+        border-radius: 10px;
+    }
+    .editar input, select, textarea{
+        background-color: #ffffff;
+        width: 80%;
+        color: #000000;
+        border-radius: 5px;
+    }
+    .editar h6{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: 1.3em;
+    }
+    .editar input[type="submit"]{
+        margin-top: 20px;
+        background-color: #333333;
+        border: none;
+        color: #ffffff;
+        font-weight: 600;
+        height: 30px;
+        cursor: pointer;
+        font-size: 17px;
+    }
+    .editar button{
+        background-color: #333333;
+        border: none;
+        width: 80%;
+        color: #ffffff;
+        height: 30px;
+        font-size: 15px;
+        font-weight: 600;
+        margin-top: 20px;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+    body:has(#editar:target) .editar{
+        display: block;
+    }
+    .b1{
+        color: #000000;
+    }
+
+
+    .deletar{
+        background-color: #000000;
+        position: fixed;
+        z-index: 2;
+        top: 175px;
+        left: 52%;
+        width: 380px;
+        height: 460px;
+        display: none;
+        border-radius: 10px;
+    }
+    .deletar input, select, textarea{
+        background-color: #ffffff;
+        width: 80%;
+        color: black;
+        border-radius: 5px;
+    }
+    .deletar h6{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: 1.3em;
+    }
+    .deletar input[type="submit"]{
+        margin-top: 20px;
+        background-color: #3c3c3cd5;
+        color: rgb(255, 255, 255);
+        border: none;
+        height: 30px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+    .deletar button{
+        background-color: #303030;
+        border: none;
+        width: 80%;
+        height: 30px;
+        font-size: 15px;
+        margin-top: 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    body:has(#deletar:target) .deletar{
+        display: block;
+    }
+
+
+
+    .cadastrar{
+        background-color: #000000d1;
+        position: fixed;
+        z-index: 2;
+        top: 175px;
+        left: 52%;
+        width: 380px;
+        height: 460px;
+        display: none;
+        border-radius: 10px;
+    }
+    .cadastrar input, select, textarea{
+        background-color: #2626269d;
+        width: 80%;
+        border-radius: 5px;
+    }
+    .cadastrar h6{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: 1.3em;
+    }
+    .cadastrar input[type="submit"]{
+        margin-top: 20px;
+        background-color: #202020;
+        color: rgb(255, 255, 255);
+        font-size: 15px;
+        border: none;
+        height: 30px;
+        cursor: pointer;
+    }
+    .cadastrar button{
+        background-color: #222222;
+        border: none;
+        width: 80%;
+        height: 30px;
+        font-size: 1.3em;
+        font-size: 15px;
+        margin-top: 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    body:has(#cadastrar:target) .cadastrar{
+        display: block;
+    }
+
+    
+
+    .imag{
+        background-color: #000000c1;
+        position: fixed;
+        z-index: 2;
+        top: 300px;
+        left: 27.5%;
+        width: 400px;
+        height: 330px;
+        border-radius: 10px;
+        display: none;
+    }
+    .imag input{
+        background-color: rgb(255, 255, 255);
+        width: 80%;
+        color: #000000;
+        font-size: 1.3em;
+        margin-left: 40px;
+        margin-top: 20px;
+        border-radius: 10px;
+
+    }
+    .imag input[type="submit"]{
+        margin-top: 20px;
+        margin-left: 40px;
+        background-color: #252525;
+        border: none;
+        font-weight: 600;
+        color: rgb(255, 255, 255);
+        cursor: pointer;
+    }
+    .imag button{
+        background-color: red;
+        border: none;
+        width: 215%;
+        height: 30px;
+        margin-top: 20px;
+        font-weight: 600;
+        margin-left: 48px;
+        font-size: 1.3em;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .imag a{
+        text-decoration: none;
+    }
+    body:has(#imagem:target) .imag{
+        display: flex;
+    }
+    .imag h1{
+        font-size: 35px;
+        padding: 5px;
+        margin-left: 147px;
+        padding-top: 30px;
+        color: rgb(255, 255, 255);
+    }
+    .usu{
+        background-color: #000000c6;
+        position: fixed;
+        z-index: 2;
+        top: 160px;
+        left: 27.5%;
+        width: 400px;
+        height: 530px;
+        border-radius: 20px;
+        display: none;
+    }
+    .us{
+        margin-bottom: 5px;
+    }
+    .usu input,select,textarea{
+        background-color: rgb(255, 255, 255);
+        width: 80%;
+        font-size: 1.3em; 
+        color: #000000;   
+        border-radius: 10px;
+    }
+    .usu input[type="submit"]{
+        margin-top: 25px;
+        margin-bottom: 5px;
+        height: 40px;
+        background-color: #2b2b2b;
+        border: none;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+
+    }
+    .usu button{
+        background-color: rgba(255, 0, 0, 0.884);
+        border: none;
+        width: 80%;
+        font-weight: 600;
+        height: 30px;
+        margin-top: 20px;
+        color: white;
+        font-size: 1.3em;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .usu a{
+        text-decoration: none;
+    }
+    body:has(#usu:target) .usu{
+        display: block;
+    }
+    .usu h1{
+        font-size: 30px;
+        padding: 10px;
+        
+
+    }
+    .usu .us{
+        padding-top: 50px;
+    }
+}
+/* Padrão de Tablet*/
+@media  (max-width:768px){
+
+}
+
+
+/* Padrão de Celular*/
+@media  (max-width:576px){
+
+}
